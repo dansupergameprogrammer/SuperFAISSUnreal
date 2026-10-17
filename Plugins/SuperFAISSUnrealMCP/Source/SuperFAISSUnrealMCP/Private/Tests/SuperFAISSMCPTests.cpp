@@ -393,7 +393,7 @@ bool FSuperFAISSMCPToolValidationTest::RunTest(const FString& Parameters)
 // T-V2.3-U2 — the read-only report surface: DescribeScratchBank states the
 // retention flag and, once a report was taken, the recall number WITH its
 // generation stamp and stale mark — a stale report reads as stale through the
-// surface, never silently current. MCP stays read-only (the R-M4 posture): the
+// surface, never silently current. MCP stays read-only by design: the
 // report is taken by game code; the tool only describes it.
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(
 	FSuperFAISSMCPScratchRecallTest,
