@@ -22,6 +22,7 @@
 #include "superfaiss/superfaiss.h"
 
 #include "../../../ThirdParty/SuperFAISS/tests/xd_fixtures.h"
+#include "Engine/Engine.h"
 
 namespace
 {

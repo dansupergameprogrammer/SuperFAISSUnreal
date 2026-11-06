@@ -3,6 +3,7 @@
 #include "DrawDebugHelpers.h"
 #include "MassExecutionContext.h"
 #include "SuperFAISSSwarmSubsystem.h"
+#include "Engine/World.h"
 
 USuperFAISSSwarmProcessor::USuperFAISSSwarmProcessor()
 	: EntityQuery(*this)

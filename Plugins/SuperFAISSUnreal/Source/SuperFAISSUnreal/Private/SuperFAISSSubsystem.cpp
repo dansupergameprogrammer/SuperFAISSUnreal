@@ -14,6 +14,8 @@
 #include "SuperFAISSVectorBank.h"
 
 #include "superfaiss/superfaiss.h"
+#include "Async/Async.h"
+#include "Misc/ScopeLock.h"
 
 // Plugin plan section 5.1: the dedicated, zero-cost-when-off channel (declared
 // SUPERFAISSUNREAL_API in the header so the editor module's own three named scopes,

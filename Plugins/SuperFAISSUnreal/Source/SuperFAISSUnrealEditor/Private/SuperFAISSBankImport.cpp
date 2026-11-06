@@ -9,6 +9,7 @@
 #include "SuperFAISSVectorBank.h"
 
 #include "superfaiss/superfaiss.h"
+#include "UObject/Package.h"
 
 namespace
 {

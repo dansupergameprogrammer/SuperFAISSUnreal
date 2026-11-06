@@ -4,6 +4,9 @@
 #include "SuperFAISSBankImport.h"
 #include "SuperFAISSBankLint.h"
 #include "SuperFAISSVectorBank.h"
+#include "AssetRegistry/AssetData.h"
+#include "Misc/Parse.h"
+#include "Modules/ModuleManager.h"
 
 int32 USuperFAISSUnrealValidateCommandlet::Main(const FString& Params)
 {

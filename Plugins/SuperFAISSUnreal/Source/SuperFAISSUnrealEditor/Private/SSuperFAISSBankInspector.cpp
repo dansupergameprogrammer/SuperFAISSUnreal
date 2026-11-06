@@ -27,6 +27,11 @@
 #include "Widgets/Text/STextBlock.h"
 
 #include "superfaiss/superfaiss.h"
+#include "AssetRegistry/AssetData.h"
+#include "Engine/Engine.h"
+#include "Modules/ModuleManager.h"
+#include "Styling/CoreStyle.h"
+#include "Widgets/SBoxPanel.h"
 
 namespace
 {

@@ -5,6 +5,7 @@
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"
 #include "UObject/Package.h"
+#include "Engine/Engine.h"
 
 USuperFAISSPrototypeAsset* USuperFAISSAuthoringLibrary::CreatePrototypeAsset(
 	const USuperFAISSVectorBank* Bank,

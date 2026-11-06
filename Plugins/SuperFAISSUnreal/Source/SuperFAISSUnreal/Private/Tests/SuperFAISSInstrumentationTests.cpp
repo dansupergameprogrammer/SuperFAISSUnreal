@@ -29,6 +29,7 @@
 #include "Trace/Trace.h"
 
 #include "superfaiss/superfaiss.h"
+#include "Engine/Engine.h"
 
 namespace
 {

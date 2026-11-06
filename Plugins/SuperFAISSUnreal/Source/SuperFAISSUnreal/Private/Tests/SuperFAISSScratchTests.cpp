@@ -11,6 +11,7 @@
 #include "SuperFAISSScratchBank.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"
+#include "Engine/Engine.h"
 
 namespace
 {

@@ -16,6 +16,11 @@
 #include "Widgets/Text/STextBlock.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"
+#include "AssetRegistry/AssetData.h"
+#include "Engine/Engine.h"
+#include "Engine/World.h"
+#include "GameFramework/PlayerController.h"
+#include "Modules/ModuleManager.h"
 
 // ---------------------------------------------------------------------------
 // Station UI, side-by-side edition: one query, two banks, compared live. Pure Slate,

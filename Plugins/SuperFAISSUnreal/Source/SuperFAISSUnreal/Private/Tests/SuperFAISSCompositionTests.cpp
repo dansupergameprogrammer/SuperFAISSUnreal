@@ -16,6 +16,7 @@
 #include "superfaiss/superfaiss.h"
 
 #include <limits>
+#include "Engine/Engine.h"
 
 namespace
 {

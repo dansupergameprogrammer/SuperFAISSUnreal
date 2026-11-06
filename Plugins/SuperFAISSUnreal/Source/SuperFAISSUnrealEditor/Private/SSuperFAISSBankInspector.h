@@ -31,6 +31,8 @@
 // FSuperFAISSHit parameters directly (not just TArray<>& by reference to an already-known
 // type) -- a real include, the same reasoning as the two above.
 #include "SuperFAISSSubsystem.h"
+#include "Widgets/Views/SListView.h"
+#include "Widgets/Views/STreeView.h"
 
 // V3.2 plan section 25.9 dim 10 (Panel FEAT, audit G-6): one component of the sample the
 // Structure pass ran on. `MemberSampleIndices` are indices into the SAME sampled view
