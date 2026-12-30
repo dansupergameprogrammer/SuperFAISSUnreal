@@ -5,6 +5,7 @@
 
 #if WITH_DEV_AUTOMATION_TESTS
 
+#include "Engine/Engine.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"
 

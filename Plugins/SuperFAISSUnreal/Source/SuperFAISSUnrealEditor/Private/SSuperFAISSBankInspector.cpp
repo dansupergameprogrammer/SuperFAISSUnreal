@@ -1,8 +1,10 @@
 #include "SSuperFAISSBankInspector.h"
 
+#include "AssetRegistry/AssetData.h"
 #include "AssetRegistry/AssetRegistryModule.h"
 // SF34-002: the "Open Archive..." affordance's native file-picker.
 #include "DesktopPlatformModule.h"
+#include "Engine/Engine.h"
 #include "HAL/PlatformProcess.h"
 #include "Interfaces/IMainFrameModule.h"
 #include "IDesktopPlatform.h"
@@ -27,6 +29,9 @@
 #include "Widgets/Text/STextBlock.h"
 
 #include "superfaiss/superfaiss.h"
+#include "Modules/ModuleManager.h"
+#include "Styling/CoreStyle.h"
+#include "Widgets/SBoxPanel.h"
 
 namespace
 {

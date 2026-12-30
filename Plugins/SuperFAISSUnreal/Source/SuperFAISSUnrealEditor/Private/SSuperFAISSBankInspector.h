@@ -3,6 +3,8 @@
 #include "CoreMinimal.h"
 #include "UObject/StrongObjectPtr.h"
 #include "Widgets/SCompoundWidget.h"
+#include "Widgets/Views/SListView.h"
+#include "Widgets/Views/STreeView.h"
 
 #include "superfaiss/types.h"
 

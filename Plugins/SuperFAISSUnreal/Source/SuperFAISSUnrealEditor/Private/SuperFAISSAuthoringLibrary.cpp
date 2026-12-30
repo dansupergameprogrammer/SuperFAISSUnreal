@@ -1,6 +1,7 @@
 #include "SuperFAISSAuthoringLibrary.h"
 
 #include "AssetRegistry/AssetRegistryModule.h"
+#include "Engine/Engine.h"
 #include "SuperFAISSPrototypeAsset.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"

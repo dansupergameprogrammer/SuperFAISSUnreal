@@ -18,7 +18,7 @@ class FSuperFAISSUnrealMCPModule : public IModuleInterface
 public:
 	virtual void StartupModule() override
 	{
-		PostEngineInitHandle = FCoreDelegates::OnPostEngineInit.AddLambda([]()
+		PostEngineInitHandle = FCoreDelegates::GetOnPostEngineInit().AddLambda([]()
 		{
 			UToolsetRegistry::RegisterToolsetClass(USuperFAISSToolset::StaticClass());
 		});
@@ -26,7 +26,7 @@ public:
 
 	virtual void ShutdownModule() override
 	{
-		FCoreDelegates::OnPostEngineInit.Remove(PostEngineInitHandle);
+		FCoreDelegates::GetOnPostEngineInit().Remove(PostEngineInitHandle);
 		if (UObjectInitialized())
 		{
 			UToolsetRegistry::UnregisterToolsetClass(USuperFAISSToolset::StaticClass());

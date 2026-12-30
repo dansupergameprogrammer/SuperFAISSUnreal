@@ -11,7 +11,10 @@ machines. This is the reference engine integration of the MIT-licensed
 [SuperFAISS](https://github.com/dansupergameprogrammer/superfaiss) core
 library (vendored — no external dependency).
 
-**Current release: [v3.4.2](https://github.com/dansupergameprogrammer/SuperFAISSUnreal/releases/tag/v3.4.2)**, bundling core [v3.4.0](https://github.com/dansupergameprogrammer/superfaiss/releases/tag/v3.4.0) — see [CHANGELOG.md](Plugins/SuperFAISSUnreal/CHANGELOG.md), and [VENDORED_VERSION.txt](Plugins/SuperFAISSUnreal/Source/ThirdParty/SuperFAISS/VENDORED_VERSION.txt) for the exact core commit. Version markers in this file record when a capability landed, not the current version.
+> **Experimental pre-release for Unreal Engine 5.9 (3.4.3).** For UE 5.8, use
+> [v3.4.2](https://github.com/dansupergameprogrammer/SuperFAISSUnreal/releases/tag/v3.4.2). The automation suite passes on UE 5.9 on Windows x64; no Shipping, packaging or rendering test has been run there.
+
+**Latest stable release: [v3.4.2](https://github.com/dansupergameprogrammer/SuperFAISSUnreal/releases/tag/v3.4.2)**, bundling core [v3.4.0](https://github.com/dansupergameprogrammer/superfaiss/releases/tag/v3.4.0) — see [CHANGELOG.md](Plugins/SuperFAISSUnreal/CHANGELOG.md), and [VENDORED_VERSION.txt](Plugins/SuperFAISSUnreal/Source/ThirdParty/SuperFAISS/VENDORED_VERSION.txt) for the exact core commit. Version markers in this file record when a capability landed, not the current version.
 
 SuperFAISS is an **independent implementation** — not a fork of, derived from, or
 affiliated with Meta's FAISS; the name is nominative homage.
@@ -26,7 +29,7 @@ for the full numbers and how to reproduce them.
 
 ## Try it
 
-1. Clone. Open `ExampleProject/ExampleProject.uproject` (UE 5.8+; the project finds
+1. Clone. Open `ExampleProject/ExampleProject.uproject` (UE 5.9+; the project finds
    the plugin in the repo's `Plugins/` folder via `AdditionalPluginDirectories`). Build when prompted.
 2. The editor opens on the demo map. Play in editor, type a word at it.
 

@@ -6,7 +6,7 @@ public class ExampleProjectTarget : TargetRules
 	{
 		Type = TargetType.Game;
 		BuildEnvironment = TargetBuildEnvironment.Shared;
-		DefaultBuildSettings = BuildSettingsVersion.V7;
+		DefaultBuildSettings = BuildSettingsVersion.V8;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
 		ExtraModuleNames.Add("ExampleProject");
 	}

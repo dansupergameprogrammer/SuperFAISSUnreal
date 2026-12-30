@@ -1,5 +1,6 @@
 #include "SuperFAISSBankLint.h"
 
+#include "Engine/Engine.h"
 #include "SuperFAISSPrototypeAsset.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"

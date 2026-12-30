@@ -7,6 +7,7 @@
 
 #if WITH_DEV_AUTOMATION_TESTS
 
+#include "Engine/Engine.h"
 #include "HAL/IConsoleManager.h"
 #include "SuperFAISSQueryProvider.h"
 #include "SuperFAISSScratchBank.h"

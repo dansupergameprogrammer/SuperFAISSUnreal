@@ -1,9 +1,12 @@
 #include "SuperFAISSUnrealValidateCommandlet.h"
 
+#include "AssetRegistry/AssetData.h"
 #include "AssetRegistry/AssetRegistryModule.h"
 #include "SuperFAISSBankImport.h"
 #include "SuperFAISSBankLint.h"
 #include "SuperFAISSVectorBank.h"
+#include "Misc/Parse.h"
+#include "Modules/ModuleManager.h"
 
 int32 USuperFAISSUnrealValidateCommandlet::Main(const FString& Params)
 {

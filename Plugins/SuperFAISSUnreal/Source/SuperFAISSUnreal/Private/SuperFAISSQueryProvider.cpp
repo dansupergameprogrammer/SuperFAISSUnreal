@@ -1,5 +1,6 @@
 #include "SuperFAISSQueryProvider.h"
 
+#include "Engine/Engine.h"
 #include "SuperFAISSSubsystem.h"
 #include "SuperFAISSVectorBank.h"
 

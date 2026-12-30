@@ -5,6 +5,7 @@
 
 #if WITH_DEV_AUTOMATION_TESTS
 
+#include "Engine/Engine.h"
 #include "SuperFAISSAuthoringLibrary.h"
 #include "SuperFAISSBankLint.h"
 #include "SuperFAISSPrototypeAsset.h"

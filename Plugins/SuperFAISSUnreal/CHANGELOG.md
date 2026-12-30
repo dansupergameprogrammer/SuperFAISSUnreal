@@ -7,6 +7,25 @@ release vendors.
 
 The format follows [Keep a Changelog](https://keepachangelog.com).
 
+## [3.4.3] — Unreleased
+
+The plugin now builds with shared precompiled headers off, and is checked on Unreal Engine 5.9.
+No behavior changes.
+
+### Changed
+- **The example project targets Unreal Engine 5.9**, and the MCP plugin registers through
+  `FCoreDelegates::GetOnPostEngineInit()`, because the delegate it used is deprecated. The
+  automation suite passes on 5.9 (186 tests, Windows x64, source build, editor without a renderer). A Shipping
+  build and a packaged game have not been run on 5.9.
+
+### Fixed
+- **Every source file includes what it uses.** With `bUseSharedPCHs = false` (or a
+  non-unity build), 20 files failed to compile because they leaned on the shared
+  precompiled header or a unity-build neighbour for `GEngine`, `AsyncTask`, `UWorld`,
+  `FAssetData`, `UPackage`, `SListView` and `STreeView`. Each now includes the engine
+  header that declares them. A project that turns shared precompiled headers off to cut
+  its own build times can now enable this plugin.
+
 ## [3.4.2] — 2026-09-26
 
 Source comments no longer cite internal work-tracking identifiers. No code or behavior

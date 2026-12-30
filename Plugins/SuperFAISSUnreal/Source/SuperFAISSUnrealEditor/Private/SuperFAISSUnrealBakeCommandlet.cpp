@@ -5,6 +5,7 @@
 #include "UObject/SavePackage.h"
 #include "SuperFAISSBankImport.h"
 #include "SuperFAISSVectorBank.h"
+#include "Misc/Parse.h"
 
 int32 USuperFAISSUnrealBakeCommandlet::Main(const FString& Params)
 {
