@@ -4,6 +4,7 @@
 // protocol layer is Epic's to test; the live-client half is M-V1 (build log).
 
 #include "Misc/AutomationTest.h"
+#include "Misc/PackageName.h"
 
 #if WITH_DEV_AUTOMATION_TESTS
 
